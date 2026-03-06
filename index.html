@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fresh Mart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<div class="logo">Fresh Mart</div>
+
+<div class="menu-toggle" id="menu-toggle">
+<span></span>
+<span></span>
+<span></span>
+</div>
+
+<nav id="nav-menu">
+<a href="#">Home</a>
+<a href="#">Shop</a>
+<a href="#">Categories</a>
+<a href="#">Contact</a>
+<a href="#" class="cart-btn">Cart</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Welcome to Fresh Mart</h1>
+<p>Fresh Products Delivered to Your Doorstep</p>
+<button>Shop Now</button>
+</section>
+
+<section class="products">
+
+<div class="product">
+<img src="https://via.placeholder.com/200" alt="">
+<h3>Fresh Apples</h3>
+<p>$12.00</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://via.placeholder.com/200" alt="">
+<h3>Organic Milk</h3>
+<p>$8.00</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://via.placeholder.com/200" alt="">
+<h3>Green Vegetables</h3>
+<p>$15.00</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://via.placeholder.com/200" alt="">
+<h3>Fresh Bread</h3>
+<p>$5.00</p>
+<button>Add to Cart</button>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Fresh Mart. All Rights Reserved.</p>
+</footer>
+
+<script>
+const toggle = document.getElementById("menu-toggle");
+const nav = document.getElementById("nav-menu");
+
+toggle.addEventListener("click", () => {
+nav.classList.toggle("active");
+toggle.classList.toggle("open");
+});
+</script>
+
+</body>
+</html>
